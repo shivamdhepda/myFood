@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+   
+
+   
+
+
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/css-layout/1.1.1/css-layout.min.js">
+
+
+     <title>Ghar Wala</title>
+     </head>
+
+<body>
+<header class="header" id="header">
+<!-- dnjndfdj -->
+
+
+
+
+
+<!-- njjsn -->
+  <nav class="nav container">
+    <a href="#" class="nav__logo">
+      <i class="ri-bowl-fill"></i><span>Ghar Wala</span>
+    </a>
+
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav_list">
+        <li>
+          <a href="#home" class="nav_link">Home</a>
+        </li>
+
+           <li>
+          <a href="#menu" class="nav_link">Menu</a>
+        </li>
+
+           <li>
+          <a href="#reviews" class="nav_link">Reviews</a>
+        </li>
+
+           <li>
+          <a href="#app" class="nav_link">Our App</a>
+        </li>
+
+           <li>
+          <a href="#map" class="nav_link">Find Us</a>
+        </li>
+      </ul>
+
+<section class="light">
+
+<button id="openBtn" class="open-btn">Sign In</button>
+<button id="modeToggle">🌙</button>
+
+<div class="overlay" id="overlay">
+  <div class="card">
+
+    <h2>Welcome Back</h2>
+
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <button id="signin" class="signin-btn">Sign In</button>
+
+    
+    <div id="g_id_onload"
+         data-client_id="YOUR_GOOGLE_CLIENT_ID"
+         data-callback="handleGoogle">
+    </div>
+    <div class="g_id_signin"></div>
+
+    
+    <button class="fb-btn" onclick="fbLogin()">Facebook Login</button>
+
+  </div>
+</div>
+</section>
+
+
+      <!-- Theme Button -->
+
+      <i class="ri-moon-fill nav_theme" id="theme-button"></i>
+    </div>
+
+    <!-- Toggle button -->
+ <div class="nav_toggle" id="nav-toggle">
+  <i class="ri-menu-5-fill"></i>
+ </div>
+
+  </nav>
+
+</header>
+
+ <div class="thank-you-box" id="thankYouBox">
+    <p>Thank you for visiting!</p>
+    <button onclick="closeAlert()" >Close</button>
+  </div>
+
+
+
+<main class="main">
+<!-- clock -->
+  <div class="clock">
+  <h2>This Time :</h2>
+  <div id="time">Loading...</div>
+  
+</div>
+
+                     <!-- HOME -->
+
+   <section class="home section" id="home">
+<div class="home_container container grid">
+  <div class="home_data">
+
+    <div>
+
+
+
+
+
+
+
+
+      <h1 class="home_title">
+         Enjoy Your Delicious <span>Food</span>
+      </h1>
+
+      <p class="home_description">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Quas recusandae facilis minus laborum quisquam inventore.
+      </p>
+
+      <a href="#menu" class="button">Order Now</a>
+
+    </div>
+
+    <div class="home_social">
+      <a href="https://m.me/bedimcode" target="_blank" class="home_link">
+         <i class="ri-messenger-fill"></i>
+      </a>
+
+       <a href="https://www.instagram.com/bedimcode/" target="_blank" class="home_link">
+        <i class="ri-instagram-fill"></i>
+      </a>
+
+       <a href="https://api,whatsapp.com" target="_blank" class="home_link">
+        <i class="ri-whatsapp-fill"></i>
+      </a>
+
+       <a href="https://web.telegram.org" target="_blank" class="home_link">
+        <i class="ri-telegram-2-fill"></i>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="home_image">
+
+    <img src="img/delivery.jpg" alt="image" class="home_img">
+
+
+    <div class="home_phone">
+      <div class="home_icon">
+        <i class="ri-phone-fill"></i>
+      </div>
+
+      <address class="home_number">
+        Phone number
+        <span>+916373822789</span>
+      </address>
+
+    </div>
+    <p class="home_comment">
+      Fast delivery and friendly staff. The food was good
+      and very tasty 10/10.
+    </p>
+  </div>
+
+</div>
+
+
+   </section>
+                          <!-- SERVICE -->
+    <section class="service section" id="service">
+          
+      <h4 class="section_subtitle">OUR SERVICE</h4>
+      <h2 class="section_title">How Does It Work</h2>
+      
+      <div class="service_container container grid">
+        <div class="service_card">
+          <img src="img/online-fast.avif" alt="" class="service_img">
+
+          <h3 class="service_title">Easy To Order</h3>
+          <p class="service_description">You only need a few steps in ordering food</p>
+        </div>
+
+        <div class="service_card">
+          <img src="img/images.png" alt="" class="service_img">
+
+          <h3 class="service_title">Fastest Delivery</h3>
+          <p class="service_description">Always Delivered on time and even faster</p>
+        </div>
+
+        <div class="service_card">
+          <img src="img/download.jpg" alt="" class="service_img">
+
+          <h3 class="service_title">Best Quality</h3>
+          <p class="service_description">Not only fast for us quality is also number one</p>
+        </div>
+
+      </div> 
+
+
+    </section>
+
+
+
+
+
+
+
+  <div class="category">
+
+    <div class="container">
+
+      <div class="category-item-container has-scrollbar">
+
+        <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/indian.jpg" alt="All India" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">All India</h3>
+
+            <p class="category-item-amount">(150)</p>
+
+          </div>
+           
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div  class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/South-India.jpg" alt=" South India" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">South India</h3>
+
+            <p class="category-item-amount">(56)</p>
+
+          </div>
+           
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/gujarat.jpg" alt=" Gujrati" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Gujrati</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+            
+                      </div>
+            
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/punjab-trip-planning.jpg" alt=" Panjabi" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Panjabi
+            </h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+            
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/Maharashtra-Tourism_600.jpg" alt=" Marathi" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">marathi  </h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+            
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/indian.jpg" alt=" Rajasthani" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Rajasthani</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+          
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/Japan..png" alt=" Japanese" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Japanese</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+            
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/China..png" alt=" Chainese" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Chainese</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+           
+
+
+       
+
+         </div>
+
+        </div>
+
+          <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/Flag-South-Korea.jpg" alt=" Korean" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">Korean</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+           
+
+
+       </div>
+
+         </div>
+
+           <div class="category-item">
+
+         <div class="category-img-box">
+          <img src="img/fr" alt="France" width="60">
+         </div>
+
+         <div class="category-content-box">
+          <div class="categroy-content-flex">
+
+            <h3 class="category-item-title">France</h3>
+
+            <p class="category-item-amount">(53)</p>
+
+          </div>
+           
+
+
+       
+
+         </div>
+
+        </div>
+
+        
+
+      </div>
+
+
+    </div>
+
+
+
+  </div>
+
+
+      <!-- MENU -->
+
+    <section class="menu section" id="menu">
+      <h4 class="section_subtitle">OUR MENU</h4>
+      <h2 class="section_title">The Most Popular</h2>
+
+      <div class="menu_container container grid">
+        <article class="menu_card">
+          <img src="img/burger-art-noida-sector-72-noida-burger-joints-hh6edcla84.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Meat<br> Burger</h3>
+            <p class="menu_amount">240g</p>
+            <h3 class="menu_price">$9.90</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/delicious-vegan-burger-presentation_23-2151910878.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Grill<br>Burger</h3>
+            <p class="menu_amount">230g</p>
+            <h3 class="menu_price">$9.90</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/Malai-Paneer-1.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Malai <br> Paneer</h3>
+            <p class="menu_amount">800 </p>
+             <h3 class="menu_price">$20</h3>
+
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/waiter.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Margherita<br> Pizza</h3>
+            <p class="menu_amount">700g</p>
+            <h3 class="menu_price">$20</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/Malai-Paneer.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">methi<br>paneer</h3>
+            <p class="menu_amount">400ml</p>
+            <h3 class="menu_price">$7</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/waiter.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Refreshing <br> Lemonade</h3>
+            <p class="menu_amount">300ml</p>
+            <h3 class="menu_price">$7</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/potetows.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Cheese <br> Potatoes</h3>
+            <p class="menu_amount">342g</p>
+            <h3 class="menu_price">$10</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/waiter.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Spicy <br> Potatoes</h3>
+            <p class="menu_amount">340g</p>
+            <h3 class="menu_price">$12</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/plate-of-salad.jpg" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Mixed <br> Salad</h3>
+            <p class="menu_amount">100g</p>
+            <h3 class="menu_price">$3.40</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+
+        <article class="menu_card">
+          <img src="img/pngtree-fresh-mixed-salad-png-image_16437418.png" alt="" class="menu_img">
+
+          <div>
+            <h3 class="menu_name">Healthy <br> Salad</h3>
+            <p class="menu_amount">250g</p>
+            <h3 class="menu_price">$5.5</h3>
+          </div>
+
+          <button class="menu_button">
+            <i class="ri-shopping-bag-3-fill"></i>
+          </button>
+        </article>
+        
+        <!-- <div class="stack">
+  <div class="card active"><img src= "img/Malai-Paneer-1.jpg"></div>
+  <div class="card"><img src="img/Malai-Paneer.jpg"></div>
+  <div class="card"><img src="img/cake.jpg"></div>
+  <div class="card"><img src="img/chocolae.jpg"></div>
+</div> -->
+
+
+
+      </div>
+
+
+
+    
+   </section>
+
+                        <!-- Reviews -->
+
+    <section class="reviews section" id="reviews">
+      <div class="reviews_container container grid">
+        <div class="reviews_content">
+         <h4 class="section_subtitle">OUR REVIEWS</h4>
+         <h2 class="section_title">What They Say</h2>
+
+         <div class="reviews_swiper  swiper">
+          <div class="swiper-wrapper">
+            <article class="reviews_card swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivansh.jpg" alt="image" class="reviews_photo">
+
+              <div class="reviews_data">
+                <h3 class="reviews_name">Shivansh</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivam.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">Mr.Shivam</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card  swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivay.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">MR.Shivay</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card  swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/Virat-Kohli-1.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">Rahula</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+ 
+ 
+            <!-- dhfujcjnjoffjej -->
+
+
+
+
+
+<!-- djfdjfdfdfdjfj -->
+          </div>
+
+
+         <!-- gjfkk -->
+ <div aria-hidden class="swiper-wrapper">
+            <article class="reviews_card swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivansh.jpg" alt="image" class="reviews_photo">
+
+              <div class="reviews_data">
+                <h3 class="reviews_name">Shivansh</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivam.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">Mr.Shivam</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card  swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/shivay.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">MR.Shivay</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+
+             <article class="reviews_card  swiper-slide">
+              <div class="reviews_profile">
+              <img src="img/Virat-Kohli-1.jpg" alt="image" class="reviews_photo">
+
+              <div class="reivews_data">
+                <h3 class="reviews_name">Rahula</h3>
+
+                <div class="reviews_rating">
+                  <div class="reviews_stars">
+                    <i class="ri-star-fill"></i>
+                     <i class="ri-star-fill"></i>
+                      <i class="ri-star-fill"></i>
+                       <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                  </div>
+
+                  <h3 class="reivews_number">5.0</h3>
+                </div>
+              </div>
+              </div>
+              <p class="reviews_comment">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate blanditiis impedit at, quasi culpa  delectus aperiam.
+              </p>
+            </article>
+ 
+ 
+            <!-- dhfujcjnjoffjej -->
+
+
+
+
+
+<!-- djfdjfdfdfdjfj -->
+          </div>
+
+          <!-- mskgdk -->
+         </div>
+    
+        </div>
+
+        <div class="reviews_image">
+       <img src="img/waiter.jpg" alt="" class="reviews_img">
+        </div>
+
+      </div>
+    
+   </section>
+
+
+
+
+               <!-- App -->
+      
+               
+  <section class="app section" id="app">
+   <div class="app_container container grid">
+    <div class="app_date">
+      <h4 class="section_subtitle">OUR APP</h4>
+
+      <h2 class="section_title">Simple Way To <br> Order Your Food</h2>
+
+      <p class="app_description">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+         nesciunt unde. Porro exercitationem voluptatum obcaecati reiciendis!
+      </p>
+      <a href="#" class="button">Get The App</a>
+    </div>
+
+    <div class="app_image">
+   <img src="img/waiter.jpg" alt="image" class="app_img">
+   </div>
+   </div>
+  </section>
+
+          <!-- MAP -->
+    <section class="map section" id="map">
+      <h4 class="section_subtitle">Our Location</h4>
+      <h2 class="section_title">Find Us On The Map</h2>
+
+      <div class="map_container container grid">
+        <div class="map_area">
+          <img src="img/GoogleMapTA.webp" alt="image"class="map_img">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235526.94958915675!2d75.6990360735278!3d22.72420499694239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1769420737320!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+        </div>
+        <div class="map_content grid">
+          <div class="map_card">
+            <h3 class="map_title">
+          <i class="ri-map-pin-2-fill"></i>
+          Location
+            </h3>
+            <address class="map_info">
+           Indor -Food City- pune<br> Av.Moon #4321
+            </address>
+          </div>
+
+          <div class="map_card">
+            <h3 class="map_title">
+           <i class="ri-calendar-schedule-fill"></i>
+           Schedule
+            </h3>
+            <address class="map_info">
+              Monday - Sunday <br> 24/7
+            </address>
+          </div>
+
+          <div class="map_card">
+            <h3 class="map_title">
+           <i class="ri-phone-fill"></i>
+           Phone
+            </h3>
+            <address class="map_info">
+              +91-9873445278 
+            </address>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+
+               <!-- footer -->
+   <footer class="footer">
+    <div class="footer_container container grid">
+      <div class="footer_data">
+        <div class="footer_info">
+          <a href="#" class="footer_logo">
+      <i class="ri-bowl-fill"></i><span>Food Lover</span>
+      </a>
+
+
+      <p class="footer_description">
+        we will fill your tummy with <br> delicious food with fast delivery.
+      </p>
+        </div>
+        <div class="footer_social">
+        <a href="" target="_blank" class="footer_social-link">
+       <i class="ri-facebook-circle-fill"></i>
+        </a>
+
+        <a href="" target="_blank" class="footer_social-link">
+          <i class="ri-twitter-x-fill"></i>
+        </a>
+
+        <a href="" target="_blank" class="footer_social-link">
+          <i class="ri-instagram-fill"></i>
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=F4zEkiutI1Q" target="_blank" class="footer_social-link">
+          <i class="ri-youtube-fill"></i>
+        </a>
+        </div>
+
+      </div>
+      <div class="footer_content grid">
+
+        <div>
+          <h3 class="footer_title">Company</h3>
+          <ul class="footer_links">
+            <li>
+              <a href="#" class="footer_link">Why Food?</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">Partner with us</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">About us</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">FAQ</a>
+            </li>
+          </ul>
+        </div>
+
+         <div>
+          <h3 class="footer_title">Support</h3>
+          <ul class="footer_links">
+            <li>
+              <a href="#" class="footer_link">Account</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">Support center</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">Feedback</a>
+            </li>
+
+             <li>
+              <a href="#" class="footer_link">Contacts</a>
+            </li>
+          </ul>
+        </div>
+
+         <div class="footer_newsletter">
+          <h3 class="footer_title">Stay Connected</h3>
+          <p>
+            Question or Feedback? we'd <br> love to hear from you.
+          </p>
+
+          <form action="" class="footer_form">
+            <input type="email" placeholder="Email address" class="footer_input">
+
+            <button type="submit" class="footer_button">
+        <i class="ri-arrow-right-s-line"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <span class="footer-copy">
+
+    </span>
+   </footer>             
+
+
+</main>
+
+
+              <!-- Chat BTN -->
+<button id="chatBtn">💬</button>
+
+<div class="chatbox" id="chatbox">
+  <div class="chat-header">
+    <span>Chat Bot</span>
+    <button onclick="closeChat()" style="background:none;border:none;color:white;font-size:20px">✖</button>
+  </div>
+
+  <div class="chat-messages" id="messages"></div>
+
+  <div class="chat-input">
+    <button onclick="startVoice()">🎤</button>
+     <input id="userInput" placeholder="Type a message">
+    <button onclick="sendMsg()">➤</button>
+
+    <select id="langSelect">
+  <option value="en">EN</option>
+  <option value="hi">HI</option>
+</select>
+
+<button onclick="toggleEmoji()">😊</button>
+
+   
+  </div>
+</div>
+<div class="emoji-box" id="emojiBox">
+  <span onclick="addEmoji('😀')">😀</span>
+  <span onclick="addEmoji('😂')">😂</span>
+  <span onclick="addEmoji('😍')">😍</span>
+  <span onclick="addEmoji('👍')">👍</span>
+  <span onclick="addEmoji('🔥')">🔥</span>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<script src="swper.js"></script>
+
+    <script src="main.js"></script>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+
+
+<script async defer crossorigin="anonymous"
+src="https://connect.facebook.net/en_US/sdk.js"></script>
+
+<script src="https://apis.google.com/js/platform.js" async defer></script> 
+</body>
+</html>
